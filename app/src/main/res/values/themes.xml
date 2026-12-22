@@ -1,0 +1,7 @@
+<resources>
+    <color name="night">#FF1A1420</color>
+    <style name="Theme.RustRaid" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/night</item>
+    </style>
+    <color name="icon_sky">#FFE07048</color>
+</resources>
